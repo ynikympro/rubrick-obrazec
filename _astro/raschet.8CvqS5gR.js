@@ -1,0 +1,1 @@
+function e(e,{l:t,h:n,price:r,pack:i},a=10){let o=Math.max(0,Number(e)||0),s=1e6/((t+a)*(n+a)),c=Math.ceil(o*s),l=Math.ceil(c/i);return{perM2:Math.round(s),need:c,packs:l,order:l*i,sum:l*i*r}}var t=(e,t,n,r=1)=>2*(e+t)*n+t*t*r/2,n=e=>e.toLocaleString(`ru-RU`)+`\xA0₽`,r=e=>e.toLocaleString(`ru-RU`)+`\xA0шт.`;export{r as i,e as n,n as r,t};
