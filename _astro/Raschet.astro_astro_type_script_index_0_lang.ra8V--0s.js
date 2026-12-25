@@ -1,0 +1,4 @@
+import{c,l,s}from"./raschet.Cq0Kscqv.js";import{t}from"./kompaniya.BscjVIhW.js";document.querySelectorAll(`.raschet`).forEach(i=>{let a=()=>{let a=JSON.parse(i.dataset.p),o=i.elements.namedItem(`area`).value,n=s(o,a),e={need:l(n.need),order:l(n.order),sum:c(n.sum),pack:l(a.pack),price:c(a.price)};for(let c in e)i.querySelector(`[data-o=${c}]`).textContent=e[c];let r=`Здравствуйте! Интересует: ${a.name}, артикул ${a.art}.
+Площадь стен: ${o||0} м².
+К заказу: ${e.order}, ${e.sum}.
+Прошу подтвердить наличие и доставку.`;i.querySelector(`[data-mail]`).href=`mailto:${t.mail}?subject=${encodeURIComponent(`Заявка: `+a.name)}&body=${encodeURIComponent(r)}`};i.addEventListener(`input`,a),i.addEventListener(`submit`,c=>c.preventDefault()),a()});
