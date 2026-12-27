@@ -1,0 +1,4 @@
+import{c,l,u as n}from"./raschet.KWdmgpx2.js";import{t}from"./kompaniya.DYTQeDia.js";document.querySelectorAll(`.raschet`).forEach(i=>{let a=()=>{let a=JSON.parse(i.dataset.p),o=i.elements.namedItem(`area`).value,s=c(o,a),e={need:n(s.need),order:n(s.order),sum:l(s.sum),pack:n(a.pack),price:l(a.price)};for(let c in e)i.querySelector(`[data-o=${c}]`).textContent=e[c];let r=`Здравствуйте! Интересует: ${a.name}, артикул ${a.art}.
+Площадь стен: ${o||0} м².
+К заказу: ${e.order}, ${e.sum}.
+Прошу подтвердить наличие и доставку.`;i.querySelector(`[data-mail]`).href=`mailto:${t.mail}?subject=${encodeURIComponent(`Заявка: `+a.name)}&body=${encodeURIComponent(r)}`};i.addEventListener(`input`,a),i.addEventListener(`submit`,c=>c.preventDefault()),a()});

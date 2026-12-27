@@ -1,0 +1,1 @@
+import{r as e}from"./stroyka.DEnCXh1Y.js";e(document.querySelector(`.sd .put`));
