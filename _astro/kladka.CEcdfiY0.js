@@ -1,0 +1,1 @@
+export{t as kladka}from"./kladka.sV_WYJqL.js";
