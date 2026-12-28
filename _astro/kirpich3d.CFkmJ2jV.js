@@ -1,1 +1,0 @@
-export{i as kirpich3d}from"./kirpich3d.DbKJMjoG.js";
