@@ -1,0 +1,1 @@
+import{r as e}from"./stroyka.DObB3OW1.js";e(document.querySelector(`.sd .put`));
