@@ -1,0 +1,1 @@
+export{i as kirpich3d}from"./kirpich3d.D90t0SgV.js";
